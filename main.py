@@ -11,15 +11,15 @@ import sys
 # Ajouter le répertoire src au path
 sys.path.append(os.path.join(os.path.dirname(__file__), 'src'))
 
-from preprocessing import (
+from src.preprocessing import (
     compter_fichiers,
     creer_dossier,
     generateur_images_entrainement,
     generateur_images_test
 )
-from model import creer_modele_cnn, compiler_modele
-from train import configurer_callbacks, entrainer_modele
-from evaluate import afficher_courbes_entrainement, afficher_prediction
+from src.model import creer_modele_cnn, compiler_modele
+from src.train import configurer_callbacks, entrainer_modele
+from src.evaluate import afficher_courbes_entrainement, afficher_prediction
 
 
 def main():
